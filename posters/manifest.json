@@ -1,0 +1,875 @@
+{
+ "schema": 2,
+ "default": "",
+ "posters": {
+  "A19N": {
+   "file": "A19N.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 451,
+     "y": 206,
+     "font": "jb12",
+     "ink": "white",
+     "align": "right"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "A20N": {
+   "file": "A20N.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 444,
+     "y": 316,
+     "font": "jb12",
+     "ink": "white",
+     "align": "right"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "A21N": {
+   "file": "A21N.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 461,
+     "y": 517,
+     "font": "jb12",
+     "ink": "white",
+     "align": "right"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "A319": {
+   "file": "A319.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 448,
+     "y": 490,
+     "font": "jb12",
+     "ink": "white",
+     "align": "right"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "A320": {
+   "file": "A320.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 460,
+     "y": 687,
+     "font": "jb12",
+     "ink": "white",
+     "align": "right"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "A321": {
+   "file": "A321.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 461,
+     "y": 604,
+     "font": "jb12",
+     "ink": "white",
+     "align": "right"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "A332": {
+   "file": "A332.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 257,
+     "y": 588,
+     "font": "jb12",
+     "ink": "blue",
+     "align": "center"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "A333": {
+   "file": "A333.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 40,
+     "y": 723,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "A359": {
+   "file": "A359.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 257,
+     "y": 588,
+     "font": "jb12",
+     "ink": "blue",
+     "align": "center"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "A388": {
+   "file": "A388.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 460,
+     "y": 718,
+     "font": "jb12",
+     "ink": "red",
+     "align": "right"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "AT46": {
+   "file": "AT46.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 27,
+     "y": 184,
+     "font": "jb12",
+     "ink": "white",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "AT75": {
+   "file": "AT75.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 19,
+     "y": 630,
+     "font": "jb12",
+     "ink": "white",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "AT76": {
+   "file": "AT76.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 40,
+     "y": 148,
+     "font": "jb12",
+     "ink": "white",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B37M": {
+   "file": "B37M.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 23,
+     "y": 182,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B38M": {
+   "file": "B38M.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 123,
+     "y": 675,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B39M": {
+   "file": "B39M.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 19,
+     "y": 198,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B737": {
+   "file": "B737.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 238,
+     "y": 701,
+     "font": "jb12",
+     "ink": "red",
+     "align": "center"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B738": {
+   "file": "B738.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 305,
+     "y": 635,
+     "font": "jb12",
+     "ink": "red",
+     "align": "center"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B739": {
+   "file": "B739.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 40,
+     "y": 259,
+     "font": "jb12",
+     "ink": "red",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B744": {
+   "file": "B744.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 40,
+     "y": 723,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B752": {
+   "file": "B752.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 19,
+     "y": 292,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B763": {
+   "file": "B763.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 40,
+     "y": 224,
+     "font": "jb12",
+     "ink": "white",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B77W": {
+   "file": "B77W.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 465,
+     "y": 27,
+     "font": "jb12",
+     "ink": "black",
+     "align": "right"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "B789": {
+   "file": "B789.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 24,
+     "y": 743,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "BCS1": {
+   "file": "BCS1.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 32,
+     "y": 48,
+     "font": "jb12",
+     "ink": "red",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "BCS3": {
+   "file": "BCS3.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 32,
+     "y": 48,
+     "font": "jb12",
+     "ink": "red",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "CRJ9": {
+   "file": "CRJ9.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 238,
+     "y": 644,
+     "font": "jb12",
+     "ink": "white",
+     "align": "center"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "DH8D": {
+   "file": "DH8D.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 40,
+     "y": 723,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "E170": {
+   "file": "E170.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 19,
+     "y": 126,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "E190": {
+   "file": "E190.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 19,
+     "y": 126,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "E195": {
+   "file": "E195.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 19,
+     "y": 126,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "E290": {
+   "file": "E290.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 238,
+     "y": 72,
+     "font": "jb12",
+     "ink": "red",
+     "align": "center"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "E295": {
+   "file": "E295.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 32,
+     "y": 126,
+     "font": "jb12",
+     "ink": "red",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  },
+  "E75L": {
+   "file": "E75L.bin",
+   "fields": [
+    {
+     "t": "{route_city}|{alt}|{speed}",
+     "x": 19,
+     "y": 126,
+     "font": "jb12",
+     "ink": "black",
+     "align": "left"
+    }
+   ],
+   "bar": {
+    "y": 765,
+    "h": 35,
+    "text": "white",
+    "font": "jb12",
+    "pad": 19,
+    "left": "Overhead {place}|{time}",
+    "right": "{flight}",
+    "ink": "black"
+   }
+  }
+ },
+ "family": {
+  "A318": "A319",
+  "A339": "A333",
+  "A35K": "A359",
+  "AT43": "AT76",
+  "AT45": "AT76",
+  "AT72": "AT76",
+  "B736": "B737",
+  "B748": "B744",
+  "B772": "B77W",
+  "B77L": "B77W",
+  "B788": "B789",
+  "B78X": "B789",
+  "CRJ7": "CRJ9",
+  "CRJX": "CRJ9",
+  "E75S": "E75L"
+ },
+ "category": {
+  "A1": "LIGHT",
+  "A2": "BIZJET",
+  "A3": "NARROW",
+  "A4": "NARROW",
+  "A5": "WIDE",
+  "A6": "BIZJET",
+  "A7": "HELI",
+  "B1": "LIGHT",
+  "B4": "LIGHT"
+ },
+ "names": {
+  "A318": "Airbus A318",
+  "A319": "Airbus A319",
+  "A320": "Airbus A320",
+  "A321": "Airbus A321",
+  "A19N": "Airbus A319neo",
+  "A20N": "Airbus A320neo",
+  "A21N": "Airbus A321neo",
+  "B736": "Boeing 737-600",
+  "B737": "Boeing 737-700",
+  "B738": "Boeing 737-800",
+  "B739": "Boeing 737-900",
+  "B37M": "Boeing 737 MAX 7",
+  "B38M": "Boeing 737 MAX 8",
+  "B39M": "Boeing 737 MAX 9",
+  "E170": "Embraer E170",
+  "E75L": "Embraer E175",
+  "E75S": "Embraer E175",
+  "E190": "Embraer E190",
+  "E195": "Embraer E195",
+  "E290": "Embraer E190-E2",
+  "E295": "Embraer E195-E2",
+  "BCS1": "Airbus A220-100",
+  "BCS3": "Airbus A220-300",
+  "AT76": "ATR 72-600",
+  "AT75": "ATR 72-500",
+  "AT72": "ATR 72",
+  "AT46": "ATR 42-600",
+  "AT45": "ATR 42-500",
+  "DH8D": "Dash 8 Q400",
+  "A332": "Airbus A330-200",
+  "A333": "Airbus A330-300",
+  "A339": "Airbus A330-900neo",
+  "A359": "Airbus A350-900",
+  "A35K": "Airbus A350-1000",
+  "B772": "Boeing 777-200",
+  "B77W": "Boeing 777-300ER",
+  "B77L": "Boeing 777-200LR/F",
+  "B788": "Boeing 787-8",
+  "B789": "Boeing 787-9",
+  "B78X": "Boeing 787-10",
+  "B744": "Boeing 747-400",
+  "B748": "Boeing 747-8",
+  "A388": "Airbus A380",
+  "B763": "Boeing 767-300",
+  "A306": "Airbus A300-600",
+  "B752": "Boeing 757-200",
+  "CRJ7": "Bombardier CRJ700",
+  "CRJ9": "Bombardier CRJ900",
+  "CRJX": "Bombardier CRJ1000",
+  "D228": "Dornier 228"
+ },
+ "tracking": {
+  "x": 40,
+  "y": 270,
+  "w": 400,
+  "h": 480,
+  "r": 40
+ }
+}
