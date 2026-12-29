@@ -878,10 +878,22 @@
   "D228": "Dornier 228"
  },
  "tracking": {
-  "x": 40,
-  "y": 270,
-  "w": 400,
-  "h": 480,
-  "r": 40
+  "file": "tracking.bin",
+  "arc": {
+   "x": 240,
+   "y": 321,
+   "r": 126,
+   "w": 9
+  },
+  "bar": {
+   "y": 765,
+   "h": 35,
+   "text": "white",
+   "font": "jb12",
+   "pad": 19,
+   "left": "Overhead {place}|{time}",
+   "right": "{flight}",
+   "ink": "black"
+  }
  }
 }
